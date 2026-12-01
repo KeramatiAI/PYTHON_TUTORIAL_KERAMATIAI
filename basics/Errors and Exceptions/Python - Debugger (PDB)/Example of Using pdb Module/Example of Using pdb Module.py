@@ -31,4 +31,5 @@ Addition Result: 30
 
 ipdb> c
 Subtraction Result: 10
-Ex"""planation − In the output, you can see that at this terminal, we pressed the c command to continue execution until the next breakpoint. So we get addition result and program paused. Again we pressed c to continue execution and print the subtraction result.
+Explanation − In the output, you can see that at this terminal, we pressed the c command to continue execution until the next breakpoint. So we get addition result and program paused. Again we pressed c to continue execution and print the subtraction result.
+"""
