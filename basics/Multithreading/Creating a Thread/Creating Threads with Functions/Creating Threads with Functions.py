@@ -1,5 +1,5 @@
 """
-Creating Threads with Functions
+Creating Threads with Built-in Functions
 You can create threads by using the Thread class from the threading module. In this approach, you can create a thread by simply passing a function to the Thread object. Here are the steps to start a new thread −
 
 Define a function that you want the thread to execute.
