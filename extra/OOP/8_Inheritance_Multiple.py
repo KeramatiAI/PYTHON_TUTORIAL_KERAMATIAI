@@ -1,24 +1,25 @@
 class A:
     def __init__(self,name):
         self.name = name
-    def speak(self):
-        return "Speak->A()"
+
+    def method_a(self):
+        print("method_a->A()")
 
 class B:
     def __init__(self,name):
         self.name = name
         print("Constructor B()")
 
-    def sleep(self):
-        print("Sleep->B()")
+    def method_b(self):
+        print("method_b->B()")
 
 class C:
     def __init__(self,name):
         self.name = name
         print("Constructor C()")
 
-    def sport(self):
-        print("Sport->C()")
+    def method_c(self):
+        print("method_c->C()")
 
 class D(A,B,C):
     def __init__(self, name):
@@ -27,6 +28,6 @@ class D(A,B,C):
 
 d = D("object d")
 
-d.speak()
-d.sleep()
-d.sport()
+d.method_a()
+d.method_b()
+d.method_c()
