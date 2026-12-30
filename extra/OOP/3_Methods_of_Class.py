@@ -26,8 +26,10 @@ class Person:
 
     # class methods
     @classmethod
-    def class_method(cls):
+    def class_method(cls,s=str):
+        hair_c,eye_c,skin_c,h,w,blood_t = s.split(",")
         print(f"class method")
+        return cls(hair_c.strip(),eye_c.strip(),skin_c.strip(),h.strip(),w.strip(),blood_t.strip())
 
     # static methods
     @staticmethod
@@ -37,5 +39,10 @@ class Person:
 p = Person("Black","Brown","Cream",180.75,80.25,"O+")
 
 p.instance_method()
-p.class_method()
-p.static_method()
+person_2 = Person.class_method("Blue,Yellow,Black,165.75,76.25,O-")
+print(person_2.hair_color)
+print(person_2.eye_color)
+print(person_2.skin_color)
+print(person_2.height)
+print(person_2.weight)
+print(person_2.blood_type)
