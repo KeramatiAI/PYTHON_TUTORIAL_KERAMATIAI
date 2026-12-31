@@ -46,3 +46,17 @@ print(person_2.skin_color)
 print(person_2.height)
 print(person_2.weight)
 print(person_2.blood_type)
+
+"""
+Output:
+an instance of class Person() created , Black,Brown,Cream,180.75,80.25,O+
+instance method
+class method
+an instance of class Person() created , Blue,Yellow,Black,165.75,76.25,O-
+Blue
+Yellow
+Black
+165.75
+76.25
+O-
+"""
