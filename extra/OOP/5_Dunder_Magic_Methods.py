@@ -25,3 +25,12 @@ print(p.__repr__())
 print(p.__add__(other))
 print(p.__eq__(other))
 print(p.__len__())
+
+"""
+Output:
+(10, 20)
+Point(10, 20)
+(110, 220)
+False
+2
+"""
