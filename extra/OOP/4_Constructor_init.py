@@ -21,3 +21,7 @@ class Person:
 
 p = Person("Black","Brown","Cream",180.75,80.25,"O+")
 
+"""
+Output:
+an instance of class Person() created --> Black,Brown,Cream,180.75,80.25,O+
+"""
