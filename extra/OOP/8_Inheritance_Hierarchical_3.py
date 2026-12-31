@@ -31,3 +31,13 @@ manager = Manager("David", 80000, 10)
 developer = Developer("Jessy", 60000, "Python")
 print(manager.display_details())
 print(developer.display_details())
+
+"""
+Output:
+Constructor->Employee(),David,80000
+Constructor->Manager(),David,80000,10
+Constructor->Employee(),Jessy,60000
+Constructor->Developer(),Jessy,60000,Python
+Name: David, Salary: 80000, Team Size: 10
+Name: Jessy, Salary: 60000, Language: Python
+"""

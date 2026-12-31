@@ -18,3 +18,11 @@ print(p.name)
 p.set_name("Hasan")
 
 print(p.get_name())
+
+"""
+Output:
+Constructor class Person() -> davoud
+davoud
+name set to -> Hasan
+Hasan
+"""

@@ -32,3 +32,11 @@ d = D("object d")
 d.method_a()
 d.method_b()
 d.method_c()
+
+"""
+Output:
+Constructor D()
+method_a->A()
+method_b->B()
+method_c->C()
+"""

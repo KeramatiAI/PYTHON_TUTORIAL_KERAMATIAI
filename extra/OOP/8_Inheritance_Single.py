@@ -31,3 +31,11 @@ c.speak()
 
 d.sleep()
 c.sleep()
+
+"""
+Output:
+Constructor Dog()
+Constructor Cat()
+Sleep->Animal
+Sleep->Animal
+"""

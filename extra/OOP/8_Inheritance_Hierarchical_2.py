@@ -27,3 +27,9 @@ circle = Circle("Red", 5)
 square = Square("Blue", 4)
 print(circle.area())
 print(square.area())
+
+"""
+Output:
+78.5
+16
+"""

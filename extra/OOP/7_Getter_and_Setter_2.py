@@ -1,21 +1,22 @@
-class Person:
-
-    def __init__(self,name):
-        self.name = name
-        print(f"Constructor class Person() -> {self.name}")
+class Temperature:
+    def __init__(self, celsius):
+        self._celsius = celsius
 
     @property
-    def person(self):
-        return self.person
-    @person.setter
-    def person(self,value):
-        self.name = value
+    def celsius(self):
+        return self._celsius
 
+    @celsius.setter
+    def celsius(self, value):
+        if value < -273.15:
+            raise ValueError("زیر صفر مطلق ممکن نیست")
+        self._celsius = value
 
+t = Temperature(25)
+t.celsius = 30        # setter اجرا می‌شود
+print(t.celsius)      # getter اجرا می‌شود → 30
 
-p = Person("davoud")
-
-print(p.name)
-
-p.name = "Ally" # Setter
-print(p.name)   # Getter
+"""
+Output:
+30
+"""
