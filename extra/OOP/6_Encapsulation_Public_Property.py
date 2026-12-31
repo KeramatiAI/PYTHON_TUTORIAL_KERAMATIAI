@@ -6,3 +6,9 @@ class Person:
 p1 = Person("Linus", "Torvalds")
 print(p1.name)
 print(p1.family)
+
+"""
+Output:
+Linus
+Torvalds
+"""
