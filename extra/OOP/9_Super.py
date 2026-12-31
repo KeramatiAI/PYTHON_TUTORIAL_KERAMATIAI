@@ -1,4 +1,5 @@
-class Animal:                    # کلاس والد (Base)
+# Inheritance:Single
+class Animal:                    # (Parent Class)
     def __init__(self, name):
         self.name = name
         print(f"constructor:Animal() , {self.name}")
@@ -6,7 +7,7 @@ class Animal:                    # کلاس والد (Base)
     def speak(self):
         return "It produces a sound."
 
-class Dog(Animal):
+class Dog(Animal):               # (Child Class)
     def __init__(self, name, breed):
         super().__init__(name)   # فراخوانی __init__ والد
         self.breed = breed
